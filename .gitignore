@@ -1,6 +1,12 @@
 __pycache__/
-*.pyc
-.venv/
+*.py[cod]
+*$py.class
+*.egg-info/
 .pytest_cache/
-.ruff_cache/
-.DS_Store
+.venv/
+venv/
+build/
+dist/
+main.py
+*.json
+!requirements.txt
