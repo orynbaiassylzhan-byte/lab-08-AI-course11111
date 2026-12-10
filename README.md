@@ -17,33 +17,3 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
 pip install -r requirements.txt
-
-Usage
-Train a Q-learning agent and save the learned policy to a checkpoint:
-
-Bash
-python -m shoplearn train --fee 100 --days 5000 --seed 0 --out ckpt.json
-Resume training from an existing checkpoint:
-
-Bash
-python -m shoplearn train --fee 100 --days 5000 --seed 0 --resume ckpt.json --out ckpt.json
-Evaluate a saved checkpoint:
-
-Bash
-python -m shoplearn evaluate ckpt.json
-Compare learning performance across multiple random seeds:
-
-Bash
-python -m shoplearn compare --fee 100 --days 5000 --n-seeds 5
-Running Tests
-Run the test suite with pytest:
-
-Bash
-pytest -q
-
-Осы мәтінді `README.md` ішіне толық қойып сақтасаң, сосын PyCharm терминалында мына командалармен GitHub-қа жібере аласың:
-
-```powershell
-git add README.md
-git commit -m "Update README.md"
-git push
